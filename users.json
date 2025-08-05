@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "name": "Tyler",
+      "age": 31,
+      "state": "Florida",
+      "faveFoods": ["Pizza", "Pasta", "Rice"
+      ]
+    },
+    {
+      "name": "Steven",
+      "age": 28,
+      "state": "Ohio",
+      "faveFoods": ["Chicken", "Beef", "Pork Fried Rice"
+      ]
+    }
+  ]
+}
